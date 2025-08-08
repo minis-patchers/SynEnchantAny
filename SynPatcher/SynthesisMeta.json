@@ -1,0 +1,9 @@
+{
+  "Nickname": "SynEnchantAny",
+  "Visibility": "Exclude",
+  "OneLineDescription": "Allows you to enchant anything that's not enchanted / scripted",
+  "LongDescription": "",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [],
+  "TargetedReleases": []
+}
